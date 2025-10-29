@@ -411,8 +411,11 @@ body {
 .btn.mexico{
     width: 240px; 
 }
+
 .btn.presupuesto{
     width: 150px;
+}
+
 .botonesinfo{
     height: 25%;
     display: flex;
