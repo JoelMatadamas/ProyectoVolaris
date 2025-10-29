@@ -192,7 +192,6 @@ body {
 .infovueloc1{
     width: 60%;
     height: 100%;
-    background-color: aqua;
     padding: 30px 15px;
 }
 
@@ -245,6 +244,7 @@ body {
     font-weight: 700;
     font-style: normal;
     font-size: 25px;
+    margin-top: 5px;
 }
 
 .txtsec{
@@ -274,6 +274,7 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
+    padding: 5px;
 }
 
 .iconcal{
@@ -298,6 +299,7 @@ body {
 
 .fechaesc{
     font-size: 15px;
+    margin-top: 2px;
 }
 
 .div4 {
@@ -307,18 +309,51 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
+    padding: 5px;
 }
 
 .div5 {
     grid-row-start: 4;
-    border: solid 1px gray;
+    border: solid 2px #c0c0c0;
     border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: relative;
 }
+
+.falsocombo{
+    position: absolute;
+    right: 0;
+    background-color: #c0c0c0;
+    height: 100%;
+    width: 25px;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    span{
+        margin-top: 4px;
+        margin-left: 2px;
+        width: 20px;
+        color: #6a008a;
+    }
+}
+
 
 .div6 {
     grid-row-start: 4;
-    border: solid 1px gray;
+    border: solid 2px #c0c0c0;
     border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    span{
+        font-size: 12px;
+        color: #888888;
+    }
 }
         
 
@@ -378,4 +413,61 @@ body {
 }
 .btn.presupuesto{
     width: 150px;
+.botonesinfo{
+    height: 25%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    button{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 190px;
+        height: 50px;
+        border-radius: 50px;
+    }
+}
+
+.iconbtns{
+    width: 15px;
+    color:#6a008a;
+}
+
+.btnblanco{
+    color: whitesmoke;
+}
+
+.btnsinfo {
+    text-decoration: none;
+    color: #6a008a; 
+    border: 1px solid #6a008a; 
+    padding: 8px 25px; 
+    font-weight: bold;
+    font-size: 13px;
+    transition: all 0.3s ease; 
+}
+
+.btnsinfo:hover {
+    background-color: rgb(227, 227, 227);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btnsinfo2 {
+    background-color: #6a008a;
+    text-decoration: none;
+    color: whitesmoke; 
+    border: 1px solid #6a008a; 
+    padding: 8px 25px; 
+    font-weight: bold;
+    font-size: 13px;
+    transition: all 0.3s ease; 
+}
+
+.btnsinfo2:hover {
+    background-color: #54006d;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
 }
