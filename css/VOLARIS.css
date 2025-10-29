@@ -363,6 +363,56 @@ body {
     background-color: red;
 }
 
+.opciones-vuelo{
+    width: 100%;
+    height: 50vh;
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: row;
+    
+ }
+
+.origen{
+    width: 100%;
+    height: 60px;
+    background-color: blueviolet;
+    display: flex;
+   
+}
+
+.flechita-abajo {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+        
+}
+
+.btn{
+    height: 30px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;  
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+}
+
+.textito{
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    
+}
+
+#morado{
+    color: #6a008a;
+}
+
+.btn.mexico{
+    width: 240px; 
+}
+.btn.presupuesto{
+    width: 150px;
 .botonesinfo{
     height: 25%;
     display: flex;
