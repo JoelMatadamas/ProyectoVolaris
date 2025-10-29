@@ -245,6 +245,7 @@ body {
     font-weight: 700;
     font-style: normal;
     font-size: 25px;
+    margin-top: 5px;
 }
 
 .txtsec{
@@ -298,6 +299,7 @@ body {
 
 .fechaesc{
     font-size: 15px;
+    margin-top: 2px;
 }
 
 .div4 {
@@ -311,14 +313,46 @@ body {
 
 .div5 {
     grid-row-start: 4;
-    border: solid 1px gray;
+    border: solid 2px #c0c0c0;
     border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: relative;
 }
+
+.falsocombo{
+    position: absolute;
+    right: 0;
+    background-color: #c0c0c0;
+    height: 100%;
+    width: 25px;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    span{
+        margin-top: 4px;
+        margin-left: 2px;
+        width: 20px;
+        color: #6a008a;
+    }
+}
+
 
 .div6 {
     grid-row-start: 4;
-    border: solid 1px gray;
+    border: solid 2px #c0c0c0;
     border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    span{
+        font-size: 12px;
+        color: #888888;
+    }
 }
         
 
