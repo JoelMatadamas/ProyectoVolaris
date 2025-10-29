@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;   
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color: whitesmoke;
+    width: 100%;
+    clear: both;
+    content: '';
+    display: table;
+            
+}
+
+.menu{
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.menu img{
+        width: 130px;
+        margin-left: 20px;
+    }
+
+.txtmenu{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+    right: 20px;
+    color: rgb(136, 6, 129);
+    height: 100%;
+}
+
+.divisa{
+    height: 50%;
+    width: 180px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-left: solid 1px rgb(209, 209, 209);
+    border-right: solid 1px rgb(209, 209, 209);
+}
+
+#iconabajo{
+    width: 18px;
+    color: rgb(136, 6, 129);
+    margin-left: 5px;
+}
+
+#monedadivisa{
+    color: black;
+    font-size: 12px;
+}
+
+#registromenu{
+    font-size: 12px;
+}
+
+button {
+    height: 70%;
+    width: 110px;
+    background-color: whitesmoke; 
+    color: rgb(136, 6, 129);                      
+    border: solid 1px rgb(136, 6, 129);                      
+    border-radius: 50px;                               
+    font-size: 12px;                    
+    cursor: pointer;                    
+    transition: background-color 0.3s;  
+}
+
+button:hover {
+    background-color: rgb(170, 20, 160);
+    color: white;
+}
+
