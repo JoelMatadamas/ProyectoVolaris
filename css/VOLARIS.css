@@ -1,87 +1,136 @@
-*{
+* {
     padding: 0;
     margin: 0;
-    box-sizing: border-box;   
+    box-sizing: border-box; 
 }
 
-body{
+body {
     font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f8f8;
 }
 
-header{
-    background-color: whitesmoke;
-    width: 100%;
-    clear: both;
-    content: '';
-    display: table;
-            
-}
 
-.menu{
+.menu {
+    background-color: #ffffff;
     width: 100%;
-    margin: 0 auto;
-    position: relative;
+    height: 70px; 
+    padding: 0 30px; 
+    border-bottom: 1px solid #eeeeee; 
     display: flex;
-    flex-direction: row;
+    justify-content: space-between;
     align-items: center;
 }
 
-.menu img{
-        width: 130px;
-        margin-left: 20px;
-    }
+.logo img {
+    width: 130px;
+    vertical-align: middle; 
+}
 
-.txtmenu{
-    position: absolute;
+.usurio-seccion {
     display: flex;
-    flex-direction: row;
     align-items: center;
-    gap: 35px;
-    right: 20px;
-    color: rgb(136, 6, 129);
+    gap: 25px; 
+    font-size: 14px;
+}
+
+.lenguaje-dinero {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: #333333; 
+    padding: 0 15px; 
+}
+
+.lenguaje-dinero .icon-down {
+    width: 20px;
+    margin-left: 8px;
+    color: #6a008a;
+}
+
+.sign-up {
+    text-decoration: none;
+    color: #6a008a; 
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.login-button {
+    text-decoration: none;
+    color: #6a008a; 
+    border: 1px solid #6a008a; 
+    padding: 8px 25px; 
+    border-radius: 20px; 
+    font-weight: bold;
+    font-size: 13px;
+    transition: all 0.3s ease; 
+}
+
+.login-button:hover {
+    background-color: #6a008a;
+    color: #ffffff;
+}
+
+.nav-seleccion {
+    background-color: #ffffff;
+    width: 100%;
+    height: 50px;
+    padding: 0 30px;
+    border-bottom: 1px solid #eeeeee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-seleccion ul {
+    list-style: none; 
+    display: flex;
+    align-items: center; 
+    height: 100%; 
+}
+
+.nav-seleccion ul li a {
+    text-decoration: none;
+    display: block; 
+    font-weight: bold;
+}
+
+.nav-links-main {
+    gap: 25px; 
+}
+
+.nav-links-main li a {
+    color: #555555; 
+    font-size: 16px; 
+    padding: 0 5px;
     height: 100%;
-}
-
-.divisa{
-    height: 50%;
-    width: 180px;
     display: flex;
-    flex-direction: row;
     align-items: center;
-    justify-content: center;
-    border-left: solid 1px rgb(209, 209, 209);
-    border-right: solid 1px rgb(209, 209, 209);
+    position: relative; 
 }
 
-#iconabajo{
-    width: 18px;
-    color: rgb(136, 6, 129);
-    margin-left: 5px;
+.nav-links-main li a.active {
+    color: #6a008a; 
 }
 
-#monedadivisa{
-    color: black;
-    font-size: 12px;
+.nav-links-main li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #6a008a;
 }
 
-#registromenu{
-    font-size: 12px;
+.nav-links-segundo {
+    gap: 20px; 
 }
 
-button {
-    height: 70%;
-    width: 110px;
-    background-color: whitesmoke; 
-    color: rgb(136, 6, 129);                      
-    border: solid 1px rgb(136, 6, 129);                      
-    border-radius: 50px;                               
-    font-size: 12px;                    
-    cursor: pointer;                    
-    transition: background-color 0.3s;  
+.nav-links-segundo li a {
+    color: #777777; 
+    font-size: 13px; 
 }
 
-button:hover {
-    background-color: rgb(170, 20, 160);
-    color: white;
+.nav-links-segundo li a:hover {
+    color: #6a008a;
 }
-
