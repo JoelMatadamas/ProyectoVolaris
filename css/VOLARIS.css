@@ -368,7 +368,7 @@ body {
     height: 50vh;
     background-color: #f0f0f0;
     display: flex;
-    flex-direction: row;
+    flex-flow: column wrap;
     
  }
 
@@ -401,7 +401,7 @@ body {
 .textito{
     font-family: "Lato", sans-serif;
     font-size: 16px;
-    
+    text-align: center;
 }
 
 #morado{
@@ -413,6 +413,8 @@ body {
 }
 .btn.presupuesto{
     width: 150px;
+}
+
 .botonesinfo{
     height: 25%;
     display: flex;
@@ -470,4 +472,31 @@ body {
 .btnsinfo2:hover {
     background-color: #54006d;
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn.reiniciar{
+    border: none;
+    background-color: #f0f0f0;
+    width: 100px;
+ }
+
+.carrusel{
+    width: 100%;
+    height: 200px;
+    background-color: #c03535;
+}
+
+.barritas{
+    width: 15px;
+    height: 15px;
+    margin-right: 3px;
+         
+}
+
+.orden{
+    width: 250px;
+}
+
+.pop{
+    margin-left: 40px;
 }
