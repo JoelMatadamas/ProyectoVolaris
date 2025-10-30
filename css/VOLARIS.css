@@ -477,58 +477,7 @@ display: flex;
 }
 
 
-.opciones-vuelo{
-    width: 100%;
-    height: 50vh;
-    background-color: #27da17;
-    display: flex;
-    flex-flow: column wrap;
 
-}
-
-.origen {
-    width: 100%;
-    height: 60px;
-    background-color: blueviolet;
-    display: flex;
-
-}
-
-.flechita-abajo {
-    width: 20px;
-    height: 20px;
-    margin-left: 10px;
-
-}
-
-.btn {
-    height: 30px;
-    border-radius: 20px;
-    background-color: #ffffff;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.textito {
-    font-family: "Lato", sans-serif;
-    font-size: 16px;
-    text-align: center;
-}
-
-#morado {
-    color: #6a008a;
-}
-
-.btn.mexico {
-    width: 240px;
-}
-
-.btn.presupuesto {
-    width: 150px;
-}
 
 .botonesinfo {
     height: 25%;
@@ -590,32 +539,7 @@ display: flex;
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
 }
 
-.btn.reiniciar {
-    border: none;
-    background-color: #f0f0f0;
-    width: 100px;
-}
 
-.carrusel {
-    width: 100%;
-    height: 200px;
-    background-color: #c03535;
-}
-
-.barritas {
-    width: 15px;
-    height: 15px;
-    margin-right: 3px;
-
-}
-
-.orden {
-    width: 250px;
-}
-
-.pop {
-    margin-left: 5px;
-}
 
 .secpagoseguro{
     width: 100%;
@@ -862,4 +786,129 @@ display: flex;
     text-align: center;
     color: #797979;
     font-size: 14px;
+}
+
+.btn.reiniciar{
+    border: none;
+    background-color: #f0f0f0;
+    width: 100px;
+ }
+
+.carrusel{
+    width: 100%;
+    height: 200px;
+    background-color: #c03535;
+}
+
+.barritas{
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+    margin-left: 10px;
+         
+}
+
+.btn.orden{
+    width: 250px; 
+    margin-left: 460px;
+}
+
+.pop{
+    margin-left: 2px;
+    
+}
+
+.flechita-abajo2{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;  
+    z-index: 3;
+}
+
+.daniel{
+    width: 100%;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0
+}
+
+.opciones-vuelo{
+    width: clamp(400px,90%,1200px);
+    margin: 0 auto;
+    height: 100%;
+    background-color: #f0f0f0; 
+    display: flex;
+    flex-direction: column;
+ }
+
+.origen{
+    width: 100%;
+    height:5%;
+    background-color: #f0f0f0;
+    display: flex;
+    margin-left: 13px;
+   
+}
+
+.flechita-abajo {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+        
+}
+
+.btn{
+    height: 30px;
+    border-radius: 20px;
+    background-color: white;
+    border: none;
+    cursor: pointer;  
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+}
+
+.textito{
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+#morado{
+    color: #6a008a;
+}
+
+.btn.mexico{
+    width: 200px; 
+}
+.btn.presupuesto{
+    width: 150px;
+}
+
+.titulo{
+    background-color: #f0f0f0;
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    h2{
+        margin-left: 13px;
+        font-size: 35px;
+        font-style: normal;
+        font-family: "Lato", sans-serif
+    }
+}
+
+.dios{
+    display: flex;
+    gap: 8px ;
+    
+}
+
+.carrusel{
+    background-color: aqua;
+    width: 100%;
+    height: 75%;
 }
