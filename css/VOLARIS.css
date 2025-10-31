@@ -806,6 +806,13 @@ display: flex;
     
 }
 
+/* Daniel no tocar ya funciona
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+*/
+
 .flechita-abajo2{
     width: 20px;
     height: 20px;
@@ -942,18 +949,24 @@ display: flex;
 }
 
 .carrusel {
-    width: 100%;
+    width: 90%;
     max-width: 1200px;
+    padding-bottom: 50px; /* Espacio para la paginación */
+}
+
+.carrusel .swiper-pagination {
+    /* Anula la posición por defecto de Swiper para bajar los bullets */
+    --swiper-pagination-bottom: 0px;
 }
 
 .slider-wrapper {
-    overflow-x: auto;
-    padding: 30px ;
+    overflow: hidden ;
+    padding: 20px;
 }
 
 .card-list {
     display: flex;
-    gap: 20px;
+    gap: -1px;
 }
 
 .card-item {
@@ -1061,23 +1074,24 @@ display: flex;
 .btn-reservar:hover {
     background: linear-gradient(135deg, #8b1861 0%, #6d1249 100%);
     box-shadow: 0 6px 16px rgba(166, 30, 117, 0.4);
-    transform: translateY(-2px);
 }
 
-.btn-reservar:active {
-    transform: translateY(0);
-}
 
-.slider-wrapper  .swiper-pagination-bullets {
-    background-color: #a12885;
-    height: 15px;
+.swiper-pagination-bullet {
+    background-color: #a12885 !important;
     width: 15px;
+    height: 15px;   
 }
 
-.slider-wrapper .swiper-slide-button{
+
+
+/* Style Swiper navigation buttons (keep specificity but avoid interfering with Swiper classes) */
+.swiper-button-prev,
+.swiper-button-next {
     color: #939393;
 }
 
-.slider-wrapper .swiper-slide-button:hover{
-    color: #a12885; 
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    color: #a12885;
 }

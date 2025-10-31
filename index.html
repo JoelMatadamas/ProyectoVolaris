@@ -264,10 +264,9 @@
 
             </div>
             <div class="carrusel swiper">
-                <div class="slider-wrapper">
 
-
-                    <div class="card-list swiper-wrapper">
+                <!-- Swiper expects .swiper-wrapper to be a direct child of the .swiper container -->
+                <div class="card-list swiper-wrapper">
                         <div class="card-item swiper-slide">
                             <div class="imagensITA">
                                 <img class="img-c" src="https://assets.airtrfx.com/media-em/y4/volaris-cancun-01.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true" alt="cancunsito">
@@ -620,7 +619,6 @@
                             </div>
                         </div>
 
-
                         <div class="card-item swiper-slide">
                             <div class="imagensITA">
                                 <img class="img-c" src="https://assets.airtrfx.com/media-em/y4/seo_1500-x-500_pxm.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true" alt="cancunsito">
@@ -710,19 +708,16 @@
                         </div>
 
                     </div>
-                    
-                     <div class="swiper-pagination"></div>
-                     <div class="swiper-slide-button swiper-button-prev"></div>
-                     <div class="swiper-slide-button swiper-button-next"></div>
 
-                </div>
-                
+                     <div class="swiper-pagination"></div>
+                     <div class="swiper-button-prev"></div>
+                     <div class="swiper-button-next"></div>
+
             </div>
         </div>
 
 
     </section>
-
 
     <section class="secpagoseguro">
         <div class="contenedor3">
@@ -901,7 +896,8 @@
     </footer>
 
     <!-- Script de la api de Swiper -->
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="/Scripts/script.js"></script>
 </body>
-</html>
+
+</html> 
