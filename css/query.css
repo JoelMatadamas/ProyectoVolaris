@@ -1,0 +1,59 @@
+@media screen and (width<=480px){
+    .logo img {
+        width: 120px;
+    }
+    .usuario-seccion {
+        display: none;
+    }
+    .lenguaje-dinero{
+        display: none;
+    }
+    .sign-up{
+        display: none;
+    }
+    .login-button{
+        display: none;
+    }
+
+    /* Iconos para sesion y menu */
+    .btns-menu{
+        display: flex;
+        align-items: flex-end;
+        justify-content: right;
+        margin-right: 30px;
+    }
+    .icon-user{
+        margin: 0px 15px 0px 8dvb;
+    }
+    .icon-menu{
+        margin: 0px 15px;
+    }
+
+    /* Menu inferior */
+    .nav-inferior{
+        background-color: #f8f8f8;
+        border-top: #eee;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0px 30px;
+        height: 70px;
+        width: 100%;
+        position: fixed;
+        left: 0px;
+        bottom: 0px;
+        z-index: 2000;
+    }
+    .opcion-menu-inferior{
+        width: 60px;
+        height: 60px;
+        text-decoration: none;
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: #6a008a;
+        border-top: 2px solid #6a008a;
+        font-size: 10px;
+    }
+}

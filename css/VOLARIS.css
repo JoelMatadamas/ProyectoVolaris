@@ -816,6 +816,23 @@ display: flex;
 }
 
 .pop{
+    margin-left: 5px;
+}
+
+/* -------------------ELEMENTOS OCULTOS PARA EL DISÑO MOVIL---------------------------------
+    ----------------------NO TOCAR O SE IRA A LA MRDA---------------------------------------
+*/
+
+.menu-inferior{
+    display: none;
+}
+
+.btns-menu{
+    display: none;
+}
+
+.nav-inferior {
+    display: none;
     margin-left: 2px;
     
 }
