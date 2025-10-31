@@ -788,6 +788,220 @@ display: flex;
     font-size: 14px;
 }
 
+
+/* TODO Footer */
+
+.boletin-banner {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10; 
+}
+.boletin-info p {
+    font-size: 15px;
+    color: black;
+    margin: 0;
+}
+.boletin-info h2 {
+    font-size: 28px;
+    color: #222;
+    margin: 0;
+    text-align: right;
+}
+.boletin-formulario {
+    display: flex;
+}
+.boletin-formulario input {
+    font-size: 15px;
+    padding: 14px 20px;
+    border: 1px solid #dcdcdc;
+    border-right: none;
+    border-radius: 30px 0 0 30px;
+    outline: none;
+    min-width: 250px;
+}
+.boletin-formulario button {
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #6a008a;
+    color: #ffffff;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 0 30px 30px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.boletin-formulario button:hover {
+    background-color: #560070;
+}
+
+/* 2. Footer principal el negro*/
+.footer-principal {
+    background-color: black;
+    color: #ffffff;
+    margin-top: -80px; 
+    padding: 100px 0 40px 0; 
+    position: relative;
+    z-index: 5;
+}
+.footer-columna {
+    display: flex;
+    flex-direction: column;
+    /* min-hight: 400px; */
+}
+.footer-columnas {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    display: grid;
+    /* grid-template-columns: repeat(5, 1fr);  */
+    grid-template-columns: 0.6fr 0.6fr 0.6fr 0.6fr 1.2fr;
+    column-gap: 20px;
+    align-items: stretch;
+    
+}
+
+.footer-columna:nth-child(3) {
+    margin-right: 10px; 
+}
+
+.footer-columna h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+.footer-columna ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1;
+}
+.footer-columna ul li {
+    margin-bottom: 5px;;
+}
+.footer-columna ul li a {
+    color: #f3f3f3c4;
+    text-decoration: none;
+    font-size: 10px;;
+}
+.footer-columna ul li a:hover {
+    text-decoration: underline;
+}
+.footer-columna p {
+    font-size: 10px;
+    line-height: 1.5;
+    color: #e0e0e0;
+}
+.footer-apps {
+    display: flex;
+    gap: 15px;
+    align-items: center; 
+}
+
+.app-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px; 
+    width: 135px; 
+    background-color: black;
+    border-radius: 8px;
+    overflow: hidden; 
+    transition: transform 0.2s ease;
+}
+
+.app-btn img {
+    height: 100%; 
+    width: auto;
+
+}
+
+.app-btn:hover {
+    transform: scale(1.05); 
+}
+.enlace-ver-mas {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: auto; 
+    display: inline-block; 
+}
+.enlace-ver-mas:hover {
+    text-decoration: underline;
+}
+
+.lista-extra {
+    margin-top: 20px; 
+}
+
+.titulo-seguinos {
+    margin-top: 25px; 
+}
+
+.footer-sociales {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 12px;
+}
+
+.footer-sociales a {
+    background-color: #ffffff;
+    color: #1a1a1a; 
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+.footer-sociales a:hover {
+    transform: scale(1.1);
+}
+
+.sub-footer {
+    background-color: #111111; 
+    padding: 20px 0;
+    border-top: 1px solid #333; 
+}
+
+.sub-footer-contenido {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+.sub-footer-links {
+    display: flex;
+    gap: 25px;
+}
+.sub-footer-links a {
+    color: #aaaaaa;
+    text-decoration: none;
+}
+.sub-footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
 /* -------------------ELEMENTOS OCULTOS PARA EL DISÑO MOVIL---------------------------------
     ----------------------NO TOCAR O SE IRA A LA MRDA---------------------------------------
 */
@@ -806,13 +1020,19 @@ display: flex;
     
 }
 
+/* Daniel no tocar ya funciona
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+*/
+
 .flechita-abajo2{
     width: 20px;
     height: 20px;
     margin-right: 10px;  
     z-index: 3;
 }
-
 .daniel{
     width: 100%;
     height: 100vh;
@@ -941,10 +1161,150 @@ display: flex;
     justify-content: flex-end;
 }
 
-.carrusel{
-    background-color: aqua;
+.carrusel {
+    width: 90%;
+    max-width: 1200px;
+    padding-bottom: 50px; /* Espacio para la paginación */
+}
+
+.carrusel .swiper-pagination {
+    /* Anula la posición por defecto de Swiper para bajar los bullets */
+    --swiper-pagination-bottom: 0px;
+}
+
+.slider-wrapper {
+    overflow: hidden ;
+    padding: 20px;
+}
+
+.card-list {
+    display: flex;
+    gap: -1px;
+}
+
+.card-item {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    width: 280px;
+}
+
+
+.imagensITA {
+    position: relative;
     width: 100%;
-    height: 75%;
-    margin-bottom: 40px;
-    margin-top: -15px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.img-c {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contador-imagenes {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.destino-v {
+    padding: 16px 16px 8px 16px;
+}
+
+.destino-v span {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.3;
+    display: block;
+}
+
+.fechita {
+    padding: 0 16px 12px 16px;
+}
+
+.fechita span {
+    font-size: 15px;
+    color: #4a4a4a;
+    font-weight: 500;
+}
+
+.info {
+    padding: 0 16px 16px 16px;
+    border-bottom: 1px solid #e8e8e8;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: flex-end;
+}
+
+.info span {
+    display: block;
+    font-size: 13px;
+    color: #6a6a6a;
+    line-height: 1.6;
+}
+
+.info span:first-child {
+    font-size: 14px;
+    color: #8a8a8a;
+    margin-bottom: 2px;
+}
+
+.precio {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #a61e75 !important;
+    margin: 4px 0 8px 0 !important;
+}
+
+.botonsote {
+    padding: 16px;
+}
+
+.btn-reservar {
+    width: 100%;
+    background: linear-gradient(135deg, #a61e75 0%, #8b1861 100%);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(166, 30, 117, 0.3);
+}
+
+.btn-reservar:hover {
+    background: linear-gradient(135deg, #8b1861 0%, #6d1249 100%);
+    box-shadow: 0 6px 16px rgba(166, 30, 117, 0.4);
+}
+
+
+.swiper-pagination-bullet {
+    background-color: #a12885 !important;
+    width: 15px;
+    height: 15px;   
+}
+
+
+
+/* Style Swiper navigation buttons (keep specificity but avoid interfering with Swiper classes) */
+.swiper-button-prev,
+.swiper-button-next {
+    color: #939393;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    color: #a12885;
 }
