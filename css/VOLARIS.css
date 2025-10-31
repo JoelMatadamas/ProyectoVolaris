@@ -1067,3 +1067,17 @@ display: flex;
 .btn-reservar:active {
     transform: translateY(0);
 }
+
+.slider-wrapper  .swiper-pagination-bullets {
+    background-color: #a12885;
+    height: 15px;
+    width: 15px;
+}
+
+.slider-wrapper .swiper-slide-button{
+    color: #939393;
+}
+
+.slider-wrapper .swiper-slide-button:hover{
+    color: #a12885; 
+}
