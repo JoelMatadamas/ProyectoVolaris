@@ -788,37 +788,6 @@ display: flex;
     font-size: 14px;
 }
 
-.btn.reiniciar{
-    border: none;
-    background-color: #f0f0f0;
-    width: 100px;
-    color: #a12885;
- }
-
-.carrusel{
-    width: 100%;
-    height: 200px;
-    background-color: #c03535;
-}
-
-.barritas{
-    width: 15px;
-    height: 15px;
-    margin-right: 5px;
-    margin-left: 10px;
-         
-}
-
-.btn.orden{
-    width: 250px; 
-    margin-left: 460px;
-    color: #a12885;
-}
-
-.pop{
-    margin-left: 5px;
-}
-
 /* -------------------ELEMENTOS OCULTOS PARA EL DISÑO MOVIL---------------------------------
     ----------------------NO TOCAR O SE IRA A LA MRDA---------------------------------------
 */
@@ -898,14 +867,6 @@ display: flex;
     color: #a12885;
 }
 
-.btn.mexico{
-    width: 200px; 
-    color: #a12885;
-}
-.btn.presupuesto{
-    width: 150px;
-}
-
 .titulo{
     background-color: #f0f0f0;
     width: 100%;
@@ -922,9 +883,62 @@ display: flex;
 }
 
 .dios{
+    width: 100%;
     display: flex;
-    gap: 8px ;
     margin-top: -40px;
+    position: relative;
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+}   
+
+.btn.reiniciar{
+    border: none;
+    background-color: #f0f0f0;
+    width: 100px;
+    color: #a12885;
+ }
+
+
+.barritas{
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+    margin-left: 10px;
+         
+}
+
+.btn.mexico{
+    width: 200px; 
+    color: #a12885;
+}
+.btn.presupuesto{
+    width: 150px;
+}
+
+.btn.orden{
+    width: 250px; 
+    color: #a12885;
+}
+
+.pop{
+    margin-left: 5px;
+}
+
+.botones-p{
+    height: auto;
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.boton-miado{
+    height: auto;
+    width: 40%;
+    display: flex;
+    justify-content: flex-end;
 }
 
 .carrusel{
