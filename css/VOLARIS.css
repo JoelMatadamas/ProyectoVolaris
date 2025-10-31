@@ -370,14 +370,13 @@ body {
     display: flex;
     flex-flow: column wrap;
     
- }
+}
 
 .origen{
     width: 100%;
     height: 60px;
     background-color: blueviolet;
     display: flex;
-   
 }
 
 .flechita-abajo {
@@ -479,7 +478,7 @@ body {
     border: none;
     background-color: #f0f0f0;
     width: 100px;
- }
+}
 
 .carrusel{
     width: 100%;
@@ -491,7 +490,6 @@ body {
     width: 15px;
     height: 15px;
     margin-right: 3px;
-         
 }
 
 .orden{
@@ -500,4 +498,20 @@ body {
 
 .pop{
     margin-left: 5px;
+}
+
+/* -------------------ELEMENTOS OCULTOS PARA EL DISÑO MOVIL---------------------------------
+    ----------------------NO TOCAR O SE IRA A LA MRDA---------------------------------------
+*/
+
+.menu-inferior{
+    display: none;
+}
+
+.btns-menu{
+    display: none;
+}
+
+.nav-inferior {
+    display: none;
 }
