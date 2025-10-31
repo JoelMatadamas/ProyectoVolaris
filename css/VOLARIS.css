@@ -477,58 +477,7 @@ display: flex;
 }
 
 
-.opciones-vuelo{
-    width: 100%;
-    height: 50vh;
-    background-color: #27da17;
-    display: flex;
-    flex-flow: column wrap;
 
-}
-
-.origen {
-    width: 100%;
-    height: 60px;
-    background-color: blueviolet;
-    display: flex;
-
-}
-
-.flechita-abajo {
-    width: 20px;
-    height: 20px;
-    margin-left: 10px;
-
-}
-
-.btn {
-    height: 30px;
-    border-radius: 20px;
-    background-color: #ffffff;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.textito {
-    font-family: "Lato", sans-serif;
-    font-size: 16px;
-    text-align: center;
-}
-
-#morado {
-    color: #6a008a;
-}
-
-.btn.mexico {
-    width: 240px;
-}
-
-.btn.presupuesto {
-    width: 150px;
-}
 
 .botonesinfo {
     height: 25%;
@@ -590,32 +539,7 @@ display: flex;
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
 }
 
-.btn.reiniciar {
-    border: none;
-    background-color: #f0f0f0;
-    width: 100px;
-}
 
-.carrusel {
-    width: 100%;
-    height: 200px;
-    background-color: #c03535;
-}
-
-.barritas {
-    width: 15px;
-    height: 15px;
-    margin-right: 3px;
-
-}
-
-.orden {
-    width: 250px;
-}
-
-.pop {
-    margin-left: 5px;
-}
 
 .secpagoseguro{
     width: 100%;
@@ -865,10 +789,6 @@ display: flex;
 }
 
 
-
-
-
-
 /* TODO Footer */
 
 .boletin-banner {
@@ -924,7 +844,7 @@ display: flex;
     background-color: #560070;
 }
 
-/* 2. Footer principal (oscuro) */
+/* 2. Footer principal el negro*/
 .footer-principal {
     background-color: black;
     color: #ffffff;
@@ -936,7 +856,6 @@ display: flex;
 .footer-columna {
     display: flex;
     flex-direction: column;
-    
     /* min-hight: 400px; */
 }
 .footer-columnas {
@@ -952,7 +871,7 @@ display: flex;
 }
 
 .footer-columna:nth-child(3) {
-    margin-right: 10px; /* Espacio extra después de la tercera columna */
+    margin-right: 10px; 
 }
 
 .footer-columna h4 {
@@ -1082,4 +1001,310 @@ display: flex;
 .sub-footer-links a:hover {
     color: #ffffff;
     text-decoration: underline;
+}
+/* -------------------ELEMENTOS OCULTOS PARA EL DISÑO MOVIL---------------------------------
+    ----------------------NO TOCAR O SE IRA A LA MRDA---------------------------------------
+*/
+
+.menu-inferior{
+    display: none;
+}
+
+.btns-menu{
+    display: none;
+}
+
+.nav-inferior {
+    display: none;
+    margin-left: 2px;
+    
+}
+
+/* Daniel no tocar ya funciona
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+*/
+
+.flechita-abajo2{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;  
+    z-index: 3;
+}
+.daniel{
+    width: 100%;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0
+}
+
+.opciones-vuelo{
+    width: clamp(400px,90%,1200px);
+    margin: 0 auto;
+    height: 100%;
+    background-color: #f0f0f0; 
+    display: flex;
+    flex-direction: column;
+ }
+
+.origen{
+    width: 100%;
+    height:5%;
+    background-color: #f0f0f0;
+    display: flex;
+    margin-left: 13px;
+   
+}
+
+.flechita-abajo {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+        
+}
+
+.btn{
+    height: 30px;
+    border-radius: 20px;
+    background-color: white;
+    border: none;
+    cursor: pointer;  
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+}
+
+.textito{
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+#morado{
+    color: #a12885;
+}
+
+.titulo{
+    background-color: #f0f0f0;
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    h2{
+        margin-left: 13px;
+        font-size: 35px;
+        font-style: normal;
+        font-family: "Lato", sans-serif
+    }
+}
+
+.dios{
+    width: 100%;
+    display: flex;
+    margin-top: -40px;
+    position: relative;
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+}   
+
+.btn.reiniciar{
+    border: none;
+    background-color: #f0f0f0;
+    width: 100px;
+    color: #a12885;
+ }
+
+
+.barritas{
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+    margin-left: 10px;
+         
+}
+
+.btn.mexico{
+    width: 200px; 
+    color: #a12885;
+}
+.btn.presupuesto{
+    width: 150px;
+}
+
+.btn.orden{
+    width: 250px; 
+    color: #a12885;
+}
+
+.pop{
+    margin-left: 5px;
+}
+
+.botones-p{
+    height: auto;
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.boton-miado{
+    height: auto;
+    width: 40%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.carrusel {
+    width: 90%;
+    max-width: 1200px;
+    padding-bottom: 50px; /* Espacio para la paginación */
+}
+
+.carrusel .swiper-pagination {
+    /* Anula la posición por defecto de Swiper para bajar los bullets */
+    --swiper-pagination-bottom: 0px;
+}
+
+.slider-wrapper {
+    overflow: hidden ;
+    padding: 20px;
+}
+
+.card-list {
+    display: flex;
+    gap: -1px;
+}
+
+.card-item {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    width: 280px;
+}
+
+
+.imagensITA {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.img-c {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contador-imagenes {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.destino-v {
+    padding: 16px 16px 8px 16px;
+}
+
+.destino-v span {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.3;
+    display: block;
+}
+
+.fechita {
+    padding: 0 16px 12px 16px;
+}
+
+.fechita span {
+    font-size: 15px;
+    color: #4a4a4a;
+    font-weight: 500;
+}
+
+.info {
+    padding: 0 16px 16px 16px;
+    border-bottom: 1px solid #e8e8e8;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: flex-end;
+}
+
+.info span {
+    display: block;
+    font-size: 13px;
+    color: #6a6a6a;
+    line-height: 1.6;
+}
+
+.info span:first-child {
+    font-size: 14px;
+    color: #8a8a8a;
+    margin-bottom: 2px;
+}
+
+.precio {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #a61e75 !important;
+    margin: 4px 0 8px 0 !important;
+}
+
+.botonsote {
+    padding: 16px;
+}
+
+.btn-reservar {
+    width: 100%;
+    background: linear-gradient(135deg, #a61e75 0%, #8b1861 100%);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(166, 30, 117, 0.3);
+}
+
+.btn-reservar:hover {
+    background: linear-gradient(135deg, #8b1861 0%, #6d1249 100%);
+    box-shadow: 0 6px 16px rgba(166, 30, 117, 0.4);
+}
+
+
+.swiper-pagination-bullet {
+    background-color: #a12885 !important;
+    width: 15px;
+    height: 15px;   
+}
+
+
+
+/* Style Swiper navigation buttons (keep specificity but avoid interfering with Swiper classes) */
+.swiper-button-prev,
+.swiper-button-next {
+    color: #939393;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    color: #a12885;
 }

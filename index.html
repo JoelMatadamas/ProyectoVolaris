@@ -4,7 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- link de la api de swipe papa gg -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
     <link rel="stylesheet" href="css/VOLARIS.css">
+    <link rel="stylesheet" href="css/query.css">
     <title>Volaris Clon</title>
 </head>
 
@@ -12,7 +16,7 @@
 
     <header class="menu">
         <div class="logo">
-            <img src="/imgs/volaris.png" alt="Volaris Logo">
+            <img src="imgs/volaris.png" alt="Volaris Logo">
         </div>
 
         <div class="usurio-seccion">
@@ -26,6 +30,22 @@
             </div>
             <a href="#" class="sign-up">Sign up</a>
             <a href="#" class="login-button">Login</a>
+        </div>
+
+        <div class="btns-menu">
+            <a href="" class="icon-user">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+                    <path fill="#000000" fill-rule="evenodd"
+                        d="M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12S6.477 2 12 2s10 4.477 10 10m-7-3a3 3 0 1 1-6 0a3 3 0 0 1 6 0m-3 11.5a8.46 8.46 0 0 0 4.807-1.489c.604-.415.862-1.205.51-1.848C16.59 15.83 15.09 15 12 15s-4.59.83-5.318 2.163c-.351.643-.093 1.433.511 1.848A8.46 8.46 0 0 0 12 20.5"
+                        clip-rule="evenodd" />
+                </svg>
+            </a>
+            <a href="" class="icon-menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+                    <path fill="#000000"
+                        d="M2 6a1 1 0 0 1 1-1h18a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1m0 6.032a1 1 0 0 1 1-1h18a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1m1 5.033a1 1 0 1 0 0 2h18a1 1 0 0 0 0-2z" />
+                </svg>
+            </a>
         </div>
 
     </header>
@@ -176,65 +196,567 @@
 
 
                 </div>
-
-
-
             </div>
 
             <script src="Scripts/app.js"></script>
         </div>
     </div>
 
-    <section class="comolehacesdani">
+    <section class="daniel">
         <div class="opciones-vuelo">
-            <H2>Mejores vuelos con Volaris</H2>
+            <div class="titulo">
+                <H2>Mejores vuelos con Volaris</H2>
+            </div>
+
             <div class="origen">
-                <button class="btn mexico"> <span class="textito" id="morado"> De: Cd. México (AICM) </span>
-                    <span class="flechita-abajo">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                            stroke="currentColor" class="size-6">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-                        </svg>
-                    </span>
-                </button>
+                <div class="dios">
+                    <div class="botones-p">
+                        <button class="btn mexico"> <span class="textito" id="morado"> De: Cd. México (AICM) </span>
+                            <span class="flechita-abajo">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </span>
+                        </button>
 
-                <button class="btn presupuesto"> <span class="textito">Presupuesto</span>
-                    <span class="flechita-abajo">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                            stroke="currentColor" class="size-6">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-                        </svg>
-                    </span>
-                </button>
+                        <button class="btn presupuesto"> <span class="textito">Presupuesto</span>
+                            <span class="flechita-abajo">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </span>
+                        </button>
 
-                <button class="btn reiniciar">
-                    <span class="textito">Reiniciar</span>
-                </button>
+                        <button class="btn reiniciar">
+                            <span class="textito">Reiniciar</span>
+                        </button>
+                    </div>
 
-                <button class="btn orden">
-                    <span class="barritas">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                            stroke="currentColor" class="size-6">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
-                        </svg>
+                    <div class="boton-miado">
+                        <button class="btn orden">
+                            <span class="barritas">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12" />
+                                </svg>
 
-                    </span>
-                    <span class="textito pop">Ordenar por: Popularidad</span>
-                    <span class="flechita-abajo">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                            stroke="currentColor" class="size-6">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-                        </svg>
-                    </span>
-                </button>
+                            </span>
+                            <span class="textito pop">Ordenar por: Popularidad</span>
+                            <span class="flechita-abajo2">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </span>
+                        </button>
+                    </div>
+
+
+                </div>
 
             </div>
-            <div class="carrusel">
+            <div class="carrusel swiper">
+                <div class="card-list swiper-wrapper">
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/volaris-cancun-01.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">1/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Cancún (CUN)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>12/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$385 MXN</span>
+                            <span> Visto hace: una hora</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/everymundo_tij_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">2/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Tijuana (TIJ)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>17/11/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$829 MXN</span>
+                            <span> Visto hace: 21 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/gdl_airtrfx_images_3-1_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">3/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Guadalajara (GDL)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>01/12/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$73 MXN</span>
+                            <span> Visto hace: 27 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_everymundo_mty_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">4/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Monterrey (MTY)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>19/11/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$73 MXN</span>
+                            <span> Visto hace: 5 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_everymundo_mid_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">5/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Mérida (MID)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>07/12/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$727 MXN</span>
+                            <span> Visto hace: una hora</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/lax_airtrfx-images_3-1_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">6/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Los Ángeles (LAX)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>18/11/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$1,630 MXN</span>
+                            <span> Visto hace: 15 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_1500-x-500_sjd.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">7/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Los Cabos (SJD)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>07/12/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$649 MXN</span>
+                            <span> Visto hace: 18 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_1500-x-500_pvr.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">8/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Puerto Vallarta (PVR)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>01/12/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$99 MXN</span>
+                            <span> Visto hace: 39 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/everymundo_tgz_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">9/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Tuxtla Gutiérrez (TGZ)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>20/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$454 MXN</span>
+                            <span> Visto hace: 9 horas</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/volaris-acapulco-01.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">10/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Acapulco (ACA)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>27/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$99 MXN</span>
+                            <span> Visto hace: 2 horas</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/hmo_airtrfx_images_3-1_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">11/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Hermosillo (HMO)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>24/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$489 MXN</span>
+                            <span> Visto hace: 27 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_everymundo_mxl_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">12/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Mexicali (MXL)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>25/12/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$727 MXN</span>
+                            <span> Visto hace: 30 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_everymundo_mzt_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">13/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Mazatlán (MZT)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>12/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$727 MXN</span>
+                            <span> Visto hace: 30 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_1500-x-500_ord.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">14/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Chicago (ORD)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>18/11/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$1,455 MXN</span>
+                            <span> Visto hace: 7 horas</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/everymundo_cul_1500X500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">15/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Culiacán (CUL)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>26/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$489 MXN</span>
+                            <span> Visto hace: 12 horas</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_1500-x-500_pxm.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">16/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Puerto Escondido (PXM)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>29/11/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$73 MXN</span>
+                            <span> Visto hace: una hora</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/seo_1500-x-500_pxm.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">17/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a La Paz (PXM)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>26/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$649 MXN</span>
+                            <span> Visto hace: 49 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/hux_airtrfx_images_3-1_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">18/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Huatulco (HUX)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>29/11/2025</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$408 MXN</span>
+                            <span> Visto hace: una hora</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/hux_airtrfx_images_3-1_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">19/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Dallas (DFW)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>29/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$1,553 MXN</span>
+                            <span> Visto hace: 41 minutos</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                    <div class="card-item swiper-slide">
+                        <div class="imagensITA">
+                            <img class="img-c"
+                                src="https://assets.airtrfx.com/media-em/y4/las_airtrfx-images_3-1_1500x500.jpg?height=500&width=500&quality=80&fit=crop&format=auto&opt=true"
+                                alt="cancunsito">
+                            <div class="contador-imagenes">20/20</div>
+                        </div>
+                        <div class="destino-v">
+                            <span>Ciudad de México (MEX) a Las Vegas (LAS)</span>
+                        </div>
+                        <div class="fechita">
+                            <span>29/01/2026</span>
+                        </div>
+                        <div class="info">
+                            <span>Desde</span>
+                            <span class="precio">$1,588 MXN</span>
+                            <span> Visto hace: una hora</span>
+                            <span> Sencillo: Clase economica </span>
+                        </div>
+                        <div class="botonsote">
+                            <button class="btn-reservar">Reservar ahora</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
 
             </div>
         </div>
+
+
+        </div>
+        </div>
     </section>
+
     <section class="secpagoseguro">
         <div class="contenedor3">
             <span class="tituloseccion">Pago seguro</span>
@@ -479,6 +1001,48 @@
         </div>
     </div>
 
+    <footer class="nav-inferior">
+        <div class="opcion-menu-inferior">
+            <a href="" class="op1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28.7" viewBox="0 0 25 24">
+                    <path fill="#6a008a"
+                        d="m24.794 16.522l-.281-2.748l-10.191-5.131s.091-1.742 0-4.31a7.1 7.1 0 0 0-1.839-4.339l.005.006h-.182a7.08 7.08 0 0 0-1.834 4.312l-.001.021c-.091 2.567 0 4.31 0 4.31L.281 13.774L0 16.522l6.889-2.074l3.491-.582a23.3 23.3 0 0 0 .733 7.143l-.036-.162l-2.728 1.095v1.798l3.52-.8c.155.312.3.566.456.812l-.021-.035v.282q.047-.07.093-.143l.094.143v-.282c.135-.21.28-.464.412-.726l.023-.051l3.52.8v-1.798l-2.728-1.095c.463-1.733.728-3.723.728-5.774q0-.637-.034-1.266l.003.058l3.492.582l6.888 2.074z" />
+                </svg>
+            </a>
+            <span>Vuelos</span>
+        </div>
+        <div class="opcion-menu-inferior">
+            <a href="" class="op1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28.7" viewBox="0 0 25 24">
+                    <path fill="#6a008a"
+                        d="m24.794 16.522l-.281-2.748l-10.191-5.131s.091-1.742 0-4.31a7.1 7.1 0 0 0-1.839-4.339l.005.006h-.182a7.08 7.08 0 0 0-1.834 4.312l-.001.021c-.091 2.567 0 4.31 0 4.31L.281 13.774L0 16.522l6.889-2.074l3.491-.582a23.3 23.3 0 0 0 .733 7.143l-.036-.162l-2.728 1.095v1.798l3.52-.8c.155.312.3.566.456.812l-.021-.035v.282q.047-.07.093-.143l.094.143v-.282c.135-.21.28-.464.412-.726l.023-.051l3.52.8v-1.798l-2.728-1.095c.463-1.733.728-3.723.728-5.774q0-.637-.034-1.266l.003.058l3.492.582l6.888 2.074z" />
+                </svg>
+            </a>
+            <span>Vuelos</span>
+        </div>
+        <div class="opcion-menu-inferior">
+            <a href="" class="op1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28.7" viewBox="0 0 25 24">
+                    <path fill="#6a008a"
+                        d="m24.794 16.522l-.281-2.748l-10.191-5.131s.091-1.742 0-4.31a7.1 7.1 0 0 0-1.839-4.339l.005.006h-.182a7.08 7.08 0 0 0-1.834 4.312l-.001.021c-.091 2.567 0 4.31 0 4.31L.281 13.774L0 16.522l6.889-2.074l3.491-.582a23.3 23.3 0 0 0 .733 7.143l-.036-.162l-2.728 1.095v1.798l3.52-.8c.155.312.3.566.456.812l-.021-.035v.282q.047-.07.093-.143l.094.143v-.282c.135-.21.28-.464.412-.726l.023-.051l3.52.8v-1.798l-2.728-1.095c.463-1.733.728-3.723.728-5.774q0-.637-.034-1.266l.003.058l3.492.582l6.888 2.074z" />
+                </svg>
+            </a>
+            <span>Vuelos</span>
+        </div>
+        <div class="opcion-menu-inferior">
+            <a href="" class="op1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="28.7" viewBox="0 0 25 24">
+                    <path fill="#6a008a"
+                        d="m24.794 16.522l-.281-2.748l-10.191-5.131s.091-1.742 0-4.31a7.1 7.1 0 0 0-1.839-4.339l.005.006h-.182a7.08 7.08 0 0 0-1.834 4.312l-.001.021c-.091 2.567 0 4.31 0 4.31L.281 13.774L0 16.522l6.889-2.074l3.491-.582a23.3 23.3 0 0 0 .733 7.143l-.036-.162l-2.728 1.095v1.798l3.52-.8c.155.312.3.566.456.812l-.021-.035v.282q.047-.07.093-.143l.094.143v-.282c.135-.21.28-.464.412-.726l.023-.051l3.52.8v-1.798l-2.728-1.095c.463-1.733.728-3.723.728-5.774q0-.637-.034-1.266l.003.058l3.492.582l6.888 2.074z" />
+                </svg>
+            </a>
+            <span>Vuelos</span>
+        </div>
+    </footer>
+
+    <!-- Script de la api de Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="/Scripts/script.js"></script>
 </body>
 
 </html>
