@@ -160,6 +160,10 @@ body {
     align-items: center;
 }
 
+.vacio{
+    width: 25%;
+}
+
 .selector {
     width: 100%;
     max-width: 250px;
@@ -191,11 +195,10 @@ body {
     border-color: #6a008a;
 }
 
-
 .infovueloc1 {
-    width: 60%;
+    width: 40%;
     height: 100%;
-    padding: 30px 15px;
+    padding: 30px 30px;
 }
 
 
@@ -402,8 +405,8 @@ body {
 
 .img {
     box-shadow: 0px 4px 10px 0px black;
-    height: 100%;
-    width: 200vh;
+    height: 70vh;
+    width: 100%;
     object-fit: cover;
     border-radius: 15px;
     margin: 0;
@@ -539,7 +542,7 @@ display: flex;
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
 }
 
-
+/* SECCION PAGO DEGURO */
 
 .secpagoseguro{
     width: 100%;
