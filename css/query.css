@@ -155,26 +155,43 @@
         height: 100%;
     }
 
-    .imgsc1 {
-        width: 450px;
-        height: auto;
-        background-color: transparent;
-    }
+  .imgsc1 {
+width: 100%;
+height: 350px;
+order: 2;
+}
 
-    .carrusel1 {
-        width: 100%;
-        height: auto;
-        background-color: transparent;
-    }
+.img {
+height: 41vh;
+border-radius: 0;
+}
 
-    .img {
-        width: 100%;
-        height: 230px;
-        border-radius: 0px;
-        box-shadow: none;
-    }
+.carrusel1 {
+border-radius: 0;
+}
 
-    .botonesinfo {
+.imagenes {
+height: 100%;
+}
+
+.botones-punto {
+bottom: 15px;
+gap: 15px;
+}
+
+.atras img,
+.adelante img {
+max-width: 35px;
+}
+
+.puntos p {
+width: 10px;
+height: 10px;
+margin: 0 4px;
+}
+
+
+    /* .botonesinfo {
         height: 15%;
         padding-top: 20px;
     }
@@ -189,7 +206,7 @@
         position: absolute;
         top: -120px;
         right: 0px;
-    }
+    } */
 
     .botones-punto {
         bottom: 6px;
@@ -314,3 +331,180 @@ AHUEVOOOOOOOOOOOOOOOOOOOOOO XDDD
         padding: 6px 8px;
     }
 }
+
+
+
+
+
+/* Celular pequeño (480px) */
+@media (max-width: 480px) {
+body {
+padding-top: 110px;
+}
+
+.menu {
+height: 55px;
+padding: 0 10px;
+}
+
+.logo img {
+width: 90px;
+}
+
+.usurio-seccion {
+gap: 8px;
+font-size: 11px;
+}
+
+.lenguaje-dinero {
+padding: 0 5px;
+}
+
+.lenguaje-dinero .icon-down {
+width: 16px;
+margin-left: 5px;
+}
+
+.sign-up,
+.login-button {
+font-size: 10px;
+padding: 5px 12px;
+}
+
+.nav-seleccion {
+height: 55px;
+padding: 0 10px;
+top: 55px;
+}
+
+.nav-links-main li a {
+font-size: 13px;
+}
+
+.nav-links-segundo li a {
+font-size: 11px;
+}
+
+.contenedor1 {
+width: 100%;
+min-width: 100%;
+}
+
+.infovueloc1 {
+padding: 15px 10px;
+}
+
+.selector {
+padding: 4px;
+gap: 8px;
+}
+
+.button-selector {
+padding: 8px 12px;
+font-size: 12px;
+border-radius: 15px;
+}
+
+.seleccionvuelo {
+gap: 10px;
+margin-top: 15px;
+}
+
+.div1,
+.div2 {
+padding: 18px 12px;
+min-height: 75px;
+}
+
+.div3,
+.div4,
+.div5,
+.div6 {
+padding: 10px 12px;
+min-height: 55px;
+}
+
+.flechas {
+top: 40px;
+width: 35px;
+height: 35px;
+}
+
+.flechas span {
+width: 16px;
+}
+
+.txtimp {
+font-size: 20px;
+}
+
+.txtsec {
+font-size: 12px;
+}
+
+.fechaesc {
+font-size: 13px;
+}
+
+.salida {
+font-size: 9px;
+}
+
+.iconcal {
+width: 22px;
+margin-left: 8px;
+}
+
+.div6 span {
+font-size: 11px;
+}
+
+.imgsc1 {
+height: 280px;
+}
+
+.botones-punto {
+bottom: 10px;
+gap: 12px;
+}
+
+.atras img,
+.adelante img {
+max-width: 30px;
+}
+
+.puntos p {
+width: 8px;
+height: 8px;
+margin: 0 3px;
+}
+
+.botonesinfo {
+gap: 10px;
+margin-top: 15px;
+}
+
+.btnsinfo,
+.btnsinfo2 {
+padding: 12px 16px;
+font-size: 13px;
+border-radius: 18px;
+}
+
+.iconbtns {
+width: 18px;
+height: 18px;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
