@@ -44,7 +44,6 @@ if (typeof document === 'undefined' || typeof window === 'undefined') {
       spaceBetween: 20,
 
 
-      
       pagination: {
         el: '.swiper-pagination',
         clickable: true,
@@ -55,7 +54,22 @@ if (typeof document === 'undefined' || typeof window === 'undefined') {
         prevEl: '.swiper-button-prev',
       },
 
-      
+      breakpoints: {
+
+        0: {
+          slidesPerView: 1,
+          slidesPerGroup: 1,
+          spaceBetween: 10,
+        },
+        
+        992: {
+          slidesPerView: 4,
+          slidesPerGroup: 4,
+          spaceBetween: 20,
+        }
+
+      }
+
     });
 
     console.log('[debug] Swiper instance created:', !!swiper, swiper);

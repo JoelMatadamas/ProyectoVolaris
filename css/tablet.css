@@ -12,7 +12,7 @@
         justify-content: center;
         align-items: center;
         gap: 20px;
-        margin-top: 400px;
+        margin-top: 300px;
     }
 
     .boletin-info {
@@ -52,7 +52,8 @@
     .contenedor3 {
         width: 95%;
         margin: 0 auto;
-        padding: 78px 28px 5px;
+        padding: 0px 28px 5px;
+        margin-top: -30px;
         .tituloseccion {
             font-size: 39px;
             font-weight: bold;
@@ -92,7 +93,7 @@
 
     #emprestar {
         position: unset;
-        
+
     }
 
     .botonera1c3 {
@@ -146,31 +147,56 @@
         height: 70px;
         margin-top: 30px;
     }
-                                                                        /* Seccion Mia   */
 
-    .opciones-vuelo{
+    /* Seccion Mia   */
+
+    .opciones-vuelo {
         width: 95%;
-        
     }
-    
-    .titulo{
+
+    .origen {
+        margin-bottom: 20px;
+    }
+
+
+    .titulo {
         padding-bottom: 30px;
-        h2{
+
+        h2 {
             font-size: 28px;
         }
-    }    
-    
-    .dios{
+    }
+
+    .dios {
         display: grid;
         grid-template-rows: 1fr 1fr;
     }
 
-    .boton-miado{
+    .btn.mexico {
+        width: 250px;
+    }
+
+    .boton-miado {
         display: flex;
         align-self: flex-start;
         justify-content: flex-start;
     }
-    
+
+    .swiper-pagination-bullet {
+        background-color: #a12885 !important;
+        width: 7px;
+        height: 7px;
+    }
+
+    .carrusel {
+        padding-bottom: 30px;
+    }
+
+    #efe{
+        display: none;
+    }
+
+    /* -----------------Si lees esto gael tqm, pero mi vieja me pega */
 
 
 }
