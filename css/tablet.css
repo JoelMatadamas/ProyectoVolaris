@@ -1,0 +1,211 @@
+@media (min-width: 768px) and (max-width: 795px) {
+    body {
+        background-color: rgb(150, 189, 111);
+    }
+
+    /* -----------------------------------------------------------------------------------
+     ----------------------------------------------------------------------------- Seccion previa al formulario   */
+    .boletin-banner {
+        min-width: 95%;
+        height: 120px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 400px;
+    }
+
+    .boletin-info {
+        font-size: 12px;
+        display: flex;
+        flex-flow: column wrap;
+        align-items: flex-end;
+
+        p {
+            max-width: 230px;
+        }
+    }
+
+    .boletin-info p {
+        text-align: right;
+
+    }
+
+    .boletin-formulario {
+        margin-bottom: 0;
+        max-width: 300px;
+        margin-bottom: 20px;
+    }
+
+    .boletin-formulario input {
+        max-width: 150px;
+        padding: 14px 12px;
+    }
+
+    .boletin-formulario button {
+        max-width: 145px;
+        padding: 14px 20px;
+    }
+
+    /* --------------------------------------------- Seccion pago seguro*/
+
+    .contenedor3 {
+        width: clamp(768px, 90%, 795px);
+        padding: 78px 28px 5px;
+
+        .tituloseccion {
+            font-size: 39px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+    }
+
+    .tarjetas {
+        height: 257px;
+    }
+
+    .arribatar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logostar {
+        width: 100%;
+    }
+
+    .imgstar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-around;
+
+        img {
+            width: 90px;
+            /* mantiene proporciones */
+            height: 90px;
+            /* controla tamaño vertical */
+            object-fit: contain;
+            /* evita recortes o deformación */
+        }
+
+    }
+
+    #emprestar {
+        position: unset;
+        margin-bottom: 200px;
+    }
+
+    .botonera1c3 {
+        margin-top: 40px;
+        gap: 10px;
+    }
+
+    .btncuadrado {
+        height: 400px;
+        width: 200px;
+
+        span {
+            margin-top: 30px;
+            font-size: 20px;
+        }
+    }
+
+    .botonera2c3 {
+    
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: minmax(200px, auto); /* Solución: Altura mínima de 150px por fila */
+    gap: 0px; /* Aumenté el gap para que se vea mejor */
+    padding: 5px;
+    
+    }
+
+    .btncuadrado2 {
+        width: 100%;
+        height: 100%;
+        border-radius: 5px;
+        padding: 10px;
+        
+        span {
+            font-weight: bold;
+            font-size: 20px;
+        }
+        p {
+            font-size: 12px;
+        }
+    }
+
+    .btn-doble-colum {
+        grid-column: span 2 / span 2;
+    }
+
+    .circulofondo {
+        width: 70px;
+        height: 70px;
+        margin-top: 30px;
+    }
+
+    
+
+}
+
+@media (min-width: 796px) and (max-width: 991px) {
+    .boletin-banner {
+        min-width: 95%;
+    }
+
+    .contenedor3 {
+        width: clamp(796px, 98%, 991px);
+        padding: 78px 20px 5px;
+
+        .tituloseccion {
+            font-size: 39px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+    }
+
+    .tarjetas {
+        height: 257px;
+        width: 100%;
+    }
+
+    .arribatar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logostar {
+        width: 100%;
+    }
+
+    .imgstar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-around;
+
+        img {
+            width: 90px;
+            /* mantiene proporciones */
+            height: 90px;
+            /* controla tamaño vertical */
+            object-fit: contain;
+            /* evita recortes o deformación */
+        }
+
+    }
+
+    #emprestar {
+        position: unset;
+        margin-bottom: 200px;
+    }
+}
+
+@media (min-width: 481px){
+
+    body{
+        background-color: royalblue;
+    }
+}
