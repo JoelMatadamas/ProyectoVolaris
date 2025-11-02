@@ -1,6 +1,6 @@
-@media (min-width: 768px) and (max-width: 795px) {
+@media (min-width: 768px) and (max-width: 991px) {
     body {
-        background-color: rgb(150, 189, 111);
+        background-color: rgb(255, 235, 16);
     }
 
     /* -----------------------------------------------------------------------------------
@@ -50,9 +50,9 @@
     /* --------------------------------------------- Seccion pago seguro*/
 
     .contenedor3 {
-        width: clamp(768px, 90%, 795px);
+        width: 95%;
+        margin: 0 auto;
         padding: 78px 28px 5px;
-
         .tituloseccion {
             font-size: 39px;
             font-weight: bold;
@@ -80,9 +80,9 @@
         justify-content: space-around;
 
         img {
-            width: 90px;
+            width: 80px;
             /* mantiene proporciones */
-            height: 90px;
+            height: 80px;
             /* controla tamaño vertical */
             object-fit: contain;
             /* evita recortes o deformación */
@@ -92,7 +92,7 @@
 
     #emprestar {
         position: unset;
-        margin-bottom: 200px;
+        
     }
 
     .botonera1c3 {
@@ -146,114 +146,31 @@
         height: 70px;
         margin-top: 30px;
     }
+                                                                        /* Seccion Mia   */
 
-
-}
-
-@media (min-width: 796px) and (max-width: 991px) {
-    .boletin-banner {
-        min-width: 95%;
-        margin-top: 380px;
+    .opciones-vuelo{
+        width: 95%;
+        
     }
-
-    .contenedor3 {
-        width: clamp(796px, 98%, 991px);
-        padding: 78px 20px 5px;
-
-        .tituloseccion {
-            font-size: 39px;
-            font-weight: bold;
-            margin-bottom: 25px;
+    
+    .titulo{
+        padding-bottom: 30px;
+        h2{
+            font-size: 28px;
         }
-    }
-
-    .tarjetas {
-        height: 257px;
-        width: 100%;
-    }
-
-    .arribatar {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .logostar {
-        width: 100%;
-    }
-
-    .imgstar {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        justify-content: space-around;
-
-        img {
-            width: 90px;
-            /* mantiene proporciones */
-            height: 90px;
-            /* controla tamaño vertical */
-            object-fit: contain;
-            /* evita recortes o deformación */
-        }
-
-    }
-
-    #emprestar {
-        position: unset;
-        margin-bottom: 200px;
-    }
-
-
-    .botonera1c3 {
-        margin-top: 40px;
-        gap: 10px;
-    }
-
-    .btncuadrado {
-        height: 400px;
-        width: 200px;
-
-        span {
-            margin-top: 30px;
-            font-size: 20px;
-        }
-    }
-
-    .botonera2c3 {
-
-        margin-top: 30px;
+    }    
+    
+    .dios{
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        grid-auto-rows: minmax(200px, auto);
-        gap: 0px;
-        padding: 5px;
-
+        grid-template-rows: 1fr 1fr;
     }
 
-    .btncuadrado2 {
-        width: 100%;
-        height: 100%;
-        border-radius: 5px;
-        padding: 10px;
-
-        span {
-            font-weight: bold;
-            font-size: 20px;
-        }
-
-        p {
-            font-size: 12px;
-        }
+    .boton-miado{
+        display: flex;
+        align-self: flex-start;
+        justify-content: flex-start;
     }
+    
 
-    .btn-doble-colum {
-        grid-column: span 2 / span 2;
-    }
-
-    .circulofondo {
-        width: 70px;
-        height: 70px;
-        margin-top: 30px;
-    }
 
 }
