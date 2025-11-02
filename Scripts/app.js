@@ -50,3 +50,26 @@ function positionCarrusel(){
 }
 
 positionCarrusel();
+
+
+
+// Abre automáticamente los details en desktop (>768px)
+function manejarFooterResponsive() {
+    const footerDetails = document.querySelectorAll('.footer-columna[open], .footer-columna:not([open])');
+    const esDesktop = window.innerWidth > 768;
+
+    footerDetails.forEach(detail => {
+        if (detail.tagName === 'DETAILS') {
+            if (esDesktop) {
+                detail.setAttribute('open', ''); // Abierto en desktop
+            } else {
+                detail.removeAttribute('open'); // Cerrado en móvil
+            }
+        }
+    });
+}
+
+// Ejecutar al cargar y al redimensionar
+window.addEventListener('load', manejarFooterResponsive);
+window.addEventListener('resize', manejarFooterResponsive);
+
