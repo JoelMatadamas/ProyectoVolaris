@@ -1,6 +1,6 @@
 @media (min-width: 768px) and (max-width: 991px) {
     body {
-        background-color: rgb(255, 235, 16);
+        background-color: rgb(255, 16, 72);
     }
 
     /* -----------------------------------------------------------------------------------
@@ -196,7 +196,58 @@
         display: none;
     }
 
-    /* -----------------Si lees esto gael tqm, pero mi vieja me pega */
+    /* -----------------Si lees esto gael perdon por todo
+    --------------------tqm */
 
+    /* -------------------------------------------
+     ---------------------------------------------
+     ---------------------------  Final del archivo
+     -------------Lo logre joel, quiero agradecer a dios, 
+     -------------quiroga y a mi familia 
+     por poder adaptar el diseño a tablet */
+
+
+    .usuario-seccion {
+        display: none;
+    }
+    .lenguaje-dinero{
+        display: none;
+    }
+    .sign-up{
+        display: none;
+    }
+    .login-button{
+        display: none;
+    }
+    
+    .nav-seleccion {
+        #yutu{
+        display: none;
+    }
+    }
+
+    .btns-menu{
+        display: flex;
+        align-items: flex-end;
+        justify-content: right;
+        margin-right: 30px;
+    }
+
+    .icon-user{
+        margin: 0px 15px 0px 8dvb;
+    }
+    .icon-menu{
+        margin: 0px 15px;
+    }
+    body {
+        padding-top: 100px;
+    }
+
+    .infovueloc1 {
+    width: 45%;
+    height: 100%;
+    padding: 30px 30px;
+    }
+    
 
 }
