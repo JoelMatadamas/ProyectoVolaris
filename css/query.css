@@ -526,12 +526,14 @@ gap: 12px;
 .atras img,
 .adelante img {
 max-width: 30px;
+
 }
 
 .puntos p {
 width: 8px;
 height: 8px;
 margin: 0 3px;
+
 }
 
 .botonesinfo {
