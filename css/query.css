@@ -20,6 +20,7 @@
 
     body {
         padding: 0px;
+        padding-top: 80px;
     }
 
     /* Iconos para sesion y menu */
@@ -27,15 +28,17 @@
         display: flex;
         align-items: flex-end;
         justify-content: right;
-        margin-right: 30px;
+        
     }
+
+    .logo {
+        padding-left: 0;
+    }
+
     .icon-user{
         margin: 0px 15px 0px 8dvb;
     }
-    .icon-menu{
-        margin: 0px 15px;
-    }
-
+    
     /* Menu inferior */
     .nav-inferior{
         background-color: #f8f8f8;
@@ -98,7 +101,7 @@
     .infovueloc1 {
         width: 100%;
         padding-bottom: 0px;
-        padding-top: 130px;
+        /* padding-top: 130px; */
         height: 70%;
     }
 
@@ -170,7 +173,7 @@
     }
 
     .img {
-    height: 41vh;
+    height: 40vh;
     border-radius: 0;
     }
 
@@ -394,7 +397,7 @@ AHUEVOOOOOOOOOOOOOOOOOOOOOO XDDD
 /* Celular pequeño (480px) */
 @media (max-width: 480px) {
 body {
-padding-top: 110px;
+padding-top: 80px;
 }
 
 .menu {
