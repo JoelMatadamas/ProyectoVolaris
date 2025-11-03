@@ -42,7 +42,7 @@
         border-top: #eee;
         display: flex;
         align-items: center;
-        justify-content: space-between;
+        justify-content: flex-start;
         padding: 0px 30px;
         height: 70px;
         width: 100%;
@@ -50,6 +50,7 @@
         left: 0px;
         bottom: 0px;
         z-index: 2000;
+        gap: 40px;
     }
     .opcion-menu-inferior{
         width: 60px;
@@ -59,9 +60,16 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        color: #6a008a;
-        border-top: 2px solid #6a008a;
+        color: #000000;
+        /* border-top: 2px solid #000000; */
         font-size: 10px;
+        span {
+            text-align: center;
+        }
+    }
+    .divOp1 {
+        color: #6a008a;
+        border-top: 1px solid #6a008a;
     }
 /* Fin del menu inferior */
     .contenedor1{
@@ -90,7 +98,7 @@
     .infovueloc1 {
         width: 100%;
         padding-bottom: 0px;
-        padding-top: 70px;
+        padding-top: 130px;
         height: 70%;
     }
 
