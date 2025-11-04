@@ -72,7 +72,7 @@
     }
     .divOp1 {
         color: #6a008a;
-        border-top: 1px solid #6a008a;
+        border-top: 2px solid #6a008a;
     }
 /* Fin del menu inferior */
     .contenedor1{
@@ -175,6 +175,7 @@
     .img {
     height: 40vh;
     border-radius: 0;
+    background-color: transparent;
     }
 
     .carrusel1 {
